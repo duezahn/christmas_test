@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Merry Christmas ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <canvas id="scene" aria-label="Cây thông Giáng sinh lấp lánh xoay 3D"></canvas>
+  <div class="vignette"></div>
+  <footer><svg viewBox="0 0 1440 145" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="snow" x2="0" y2="1">
+          <stop stop-color="#ffffff" />
+          <stop offset="1" stop-color="#b5cce8" />
+        </linearGradient>
+      </defs>
+      <path fill="url(#snow)"
+        d="M0 35 Q80 20 150 40 T330 21 T510 32 T690 35 T880 20 T1060 35 T1240 27 T1440 25 V145 H0Z" />
+    </svg><button id="wish" disabled aria-label="Mở thư Giáng sinh">✉</button></footer>
+  <div id="message" role="dialog" aria-modal="true" aria-labelledby="letterTitle" hidden>
+    <div class="letter-stage">
+      <article class="paper">
+        <div class="paper-edge" aria-hidden="true"></div>
+        <!-- Góc trên trái: cành thông, quả châu & lá tầm gửi -->
+        <svg class="decor decor-tl" viewBox="0 0 120 95" fill="none" aria-hidden="true">
+          <g stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 12 Q42 18 82 10" stroke="#5b8c76" stroke-width="2" />
+            <!-- Lá xanh -->
+            <path d="M18 14 Q10 26 24 30 Q28 20 18 14 Z" fill="#2e7965" stroke="#75c5aa" stroke-width="1" />
+            <path d="M36 15 Q32 28 46 29 Q46 19 36 15 Z" fill="#266857" stroke="#75c5aa" stroke-width="1" />
+            <path d="M56 14 Q55 26 68 25 Q66 16 56 14 Z" fill="#2e7965" stroke="#75c5aa" stroke-width="1" />
+            <!-- Quả mọng đỏ -->
+            <circle cx="28" cy="18" r="2.6" fill="#d94b5a" />
+            <circle cx="33" cy="14" r="2.4" fill="#e56370" />
+            <!-- Quả châu treo -->
+            <line x1="22" y1="22" x2="22" y2="48" stroke="#d9b973" stroke-width="1" />
+            <circle cx="22" cy="57" r="9" fill="#c74356" stroke="#ffe6a0" stroke-width="1" />
+            <path d="M17 55 Q22 59 27 55" stroke="#ffe6a0" stroke-width="1.1" />
+            <line x1="48" y1="20" x2="48" y2="37" stroke="#d9b973" stroke-width="1" />
+            <circle cx="48" cy="44" r="6.8" fill="#d7a54b" stroke="#fff5df" stroke-width="1" />
+          </g>
+        </svg>
+
+        <!-- Góc trên phải: bông tuyết & sao lấp lánh -->
+        <svg class="decor decor-tr" viewBox="0 0 110 95" fill="none" aria-hidden="true">
+          <g stroke-linecap="round" stroke-linejoin="round">
+            <!-- Bông tuyết lớn -->
+            <g stroke="#d9ecff" stroke-width="1.3" opacity="0.82">
+              <path d="M44 18 V46 M30 32 H58 M34 22 L54 42 M54 22 L34 42" />
+              <path d="M41 21 L44 25 L47 21 M41 43 L44 39 L47 43 M33 29 L37 32 L33 35 M55 29 L51 32 L55 35" />
+            </g>
+            <!-- Sao vàng -->
+            <polygon points="78,52 80,57 85.5,57.5 81.5,61 82.8,66 78,63 73.2,66 74.5,61 70.5,57.5 76,57"
+              fill="#ffe6a0" opacity="0.9" />
+            <!-- Bông tuyết nhỏ & chấm sáng -->
+            <g stroke="#a7d9ff" stroke-width="1.1" opacity="0.7">
+              <path d="M22 54 V66 M16 60 H28 M18 56 L26 64 M26 56 L18 64" />
+            </g>
+            <circle cx="64" cy="24" r="1.4" fill="#ffe6a0" opacity="0.85" />
+            <circle cx="52" cy="70" r="1.3" fill="#e5f1ff" opacity="0.75" />
+          </g>
+        </svg>
+
+        <!-- Góc dưới trái: hộp quà & kẹo gậy Giáng sinh -->
+        <svg class="decor decor-bl" viewBox="0 0 120 95" fill="none" aria-hidden="true">
+          <g stroke-linecap="round" stroke-linejoin="round">
+            <!-- Kẹo gậy -->
+            <path d="M70 74 V38 A9 9 0 0 1 88 38 V43" stroke="#fff5df" stroke-width="5.5" />
+            <path d="M70 74 V38 A9 9 0 0 1 88 38 V43" stroke="#d44b5a" stroke-width="5.5" stroke-dasharray="4 5" />
+            <!-- Hộp quà -->
+            <rect x="20" y="46" width="34" height="28" rx="3" fill="#c74356" stroke="#ffe6a0" stroke-width="1.1" />
+            <rect x="17" y="41" width="40" height="8" rx="2" fill="#d95768" stroke="#ffe6a0" stroke-width="1.1" />
+            <path d="M37 41 V74" stroke="#ffe6a0" stroke-width="3.2" />
+            <path d="M37 41 C28 31 22 38 35 41 C48 38 44 31 37 41 Z" fill="#ffe6a0" />
+            <!-- Dải tuyết -->
+            <path d="M8 79 Q48 73 96 78" stroke="#d9ecff" stroke-width="2" opacity="0.65" />
+          </g>
+        </svg>
+
+        <!-- Góc dưới phải: cây thông trang trí & hộp quà -->
+        <svg class="decor decor-br" viewBox="0 0 155 150" fill="none" aria-hidden="true">
+          <g stroke-linecap="round" stroke-linejoin="round">
+            <rect x="96" y="114" width="9" height="18" rx="2" fill="#7c5b3e" />
+            <path d="M100.5 22 L76 58 L87 58 L67 88 L79 88 L59 116 H142 L122 88 L134 88 L114 58 L125 58 Z"
+              fill="#29705d" stroke="#94cbb0" stroke-width="1.2" />
+            <path d="M84 54 Q100.5 63 117 54" stroke="#ffe6a0" stroke-width="1.5" />
+            <path d="M74 84 Q100.5 95 127 84" stroke="#ffe6a0" stroke-width="1.5" />
+            <path d="M66 110 Q100.5 121 135 110" stroke="#ffe6a0" stroke-width="1.5" />
+            <polygon points="100.5,8 103.5,15.5 111.5,16 105.5,21 107.2,28.5 100.5,24.5 93.8,28.5 95.5,21 89.5,16 97.5,15.5"
+              fill="#ffe6a0" />
+            <circle cx="94" cy="46" r="2.8" fill="#ff9eb9" />
+            <circle cx="109" cy="64" r="3" fill="#a7d9ff" />
+            <circle cx="84" cy="76" r="2.8" fill="#ffe6a0" />
+            <circle cx="117" cy="96" r="3" fill="#ff9eb9" />
+            <circle cx="80" cy="102" r="2.8" fill="#a7d9ff" />
+            <circle cx="101" cy="105" r="2.8" fill="#ffe6a0" />
+            <!-- Hộp quà dưới gốc cây -->
+            <rect x="64" y="122" width="18" height="15" rx="2" fill="#c74356" stroke="#ffe6a0" stroke-width="0.9" />
+            <path d="M73 122 V137 M64 128 H82" stroke="#ffe6a0" stroke-width="1.6" />
+            <rect x="116" y="124" width="16" height="13" rx="2" fill="#d7a54b" stroke="#fff5df" stroke-width="0.9" />
+            <path d="M124 124 V137 M116 130 H132" stroke="#fff5df" stroke-width="1.4" />
+            <circle cx="52" cy="66" r="1.4" fill="#ffe6a0" opacity="0.85" />
+            <circle cx="42" cy="92" r="1.2" fill="#e5f1ff" opacity="0.8" />
+          </g>
+        </svg>
+
+        <button id="close" aria-label="Đóng thiệp">×</button>
+        <div class="letter-body">
+          <h2 id="letterTitle">Merry Christmas</h2>
+          <p id="greeting"></p>
+          <span class="signature">With love, ♡</span>
+          <button id="openGift">Mở quà 🎁</button>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <div id="giftModal" role="dialog" aria-modal="true" aria-label="Kỷ niệm Giáng sinh" hidden>
+    <div class="gift-card">
+      <img id="giftImage" src="" alt="Kỷ niệm Giáng sinh">
+    </div>
+  </div>
+
+  <audio id="bgm" src="giangsinh.mp3" loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+
+</html>
