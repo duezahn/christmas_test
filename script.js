@@ -242,14 +242,14 @@ for (const g of giftSpecs) {
 // Ảnh kỷ niệm & lời nhắn khi ông già Noel ném xuống và khi ấn xem chi tiết.
 const GIFT_MEMORIES = [
   { image: 'image/anh1.jpg', shortText: 'Giáng sinh an lành ✨', caption: 'Khoảnh khắc thật ấm áp của mùa Giáng sinh này ✨' },
-  { image: 'image/anh2.jpg', shortText: 'Luôn rạng rỡ nhé 🎄', caption: 'Mong nụ cười của cậu luôn rạng rỡ như ánh đèn Noel 🎄' },
-  { image: 'image/anh1.jpg', shortText: 'Ấm áp mùa đông ❄️', caption: 'Gửi bạn một chút dịu dàng giữa những ngày đông lạnh ❄️' },
-  { image: 'image/anh2.jpg', shortText: 'Kỷ niệm thật đẹp 🎁', caption: 'Mỗi kỷ niệm bên nhau đều là món quà quý giá nhất 🎁' },
-  { image: 'image/anh1.jpg', shortText: 'Bình an & yêu thương ♡', caption: 'Chúc cậu luôn bình an, vui vẻ và thật nhiều yêu thương ♡' },
-  { image: 'image/anh2.jpg', shortText: 'Mùa Noel thật vui 🌟', caption: 'Cùng nhau lưu giữ thêm thật nhiều mùa Giáng sinh nữa nhé! 🌟' },
-  { image: 'image/anh1.jpg', shortText: 'Ước mơ thành thật ✨', caption: 'Điều ước đêm Noel: mong mọi điều tốt đẹp nhất sẽ đến với cậu ✨' },
-   { image: 'image/anh2.jpg', shortText: 'Ước mơ thành thật ✨', caption: 'Điều ước đêm Noel: mong mọi điều tốt đẹp nhất sẽ đến với cậu ✨' },
-   { image: 'image/anh1.jpg', shortText: 'Ước mơ thành thật ✨', caption: 'Điều ước đêm Noel: mong mọi điều tốt đẹp nhất sẽ đến với cậu ✨' },
+  { image: 'image/anh3.jpg', shortText: 'Luôn rạng rỡ nhé 🎄', caption: 'Mong nụ cười của cậu luôn rạng rỡ như ánh đèn Noel 🎄' },
+  { image: 'image/anh4.jpg', shortText: 'Ấm áp mùa đông ❄️', caption: 'Gửi bạn một chút dịu dàng giữa những ngày đông lạnh ❄️' },
+  { image: 'image/anh5.jpg', shortText: 'Kỷ niệm thật đẹp 🎁', caption: 'Mỗi kỷ niệm bên nhau đều là món quà quý giá nhất 🎁' },
+  { image: 'image/anh6.jpg', shortText: 'Bình an & yêu thương ♡', caption: 'Chúc cậu luôn bình an, vui vẻ và thật nhiều yêu thương ♡' },
+  { image: 'image/anh7.jpg', shortText: 'Mùa Noel thật vui 🌟', caption: 'Cùng nhau lưu giữ thêm thật nhiều mùa Giáng sinh nữa nhé! 🌟' },
+  { image: 'image/anh8.jpg', shortText: 'Ước mơ thành thật ✨', caption: 'Điều ước đêm Noel: mong mọi điều tốt đẹp nhất sẽ đến với cậu ✨' },
+  { image: 'image/anh9.jpg', shortText: 'Ước mơ thành thật ✨', caption: 'Điều ước đêm Noel: mong mọi điều tốt đẹp nhất sẽ đến với cậu ✨' },
+  { image: 'image/anh10.jpg', shortText: 'Ước mơ thành thật ✨', caption: 'Điều ước đêm Noel: mong mọi điều tốt đẹp nhất sẽ đến với cậu ✨' },
   { image: 'image/anh2.jpg', shortText: 'Merry Christmas! 🎅', caption: 'Giáng sinh an lành, ấm áp và ngập tràn hạnh phúc nhé! 🎅' },
   
 ];
